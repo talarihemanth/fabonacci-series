@@ -1,0 +1,16 @@
+def recurgcgd(a,b):
+    low=min(a,b)
+    high=max(a,b)
+    if low==0:
+        return high
+    elif low==1:
+         return 1
+    else:
+        return recurgcgd(low,high%low)
+n1=int(input("enter the number :"))
+n2=int(input("enter the number :"))
+print(recurgcgd(n1,n2))
+
+
+
+             
